@@ -22,16 +22,16 @@
     "require": {
         "php": "^8.4",
         "spatie/laravel-package-tools": "^1.16||^2.0",
-        "illuminate/contracts": "^12.0||^13.0",
-        "illuminate/support": "^12.0||^13.0",
-        "illuminate/http": "^12.0||^13.0",
+        "illuminate/contracts": "^13.46",
+        "illuminate/support": "^13.46",
+        "illuminate/http": "^13.46",
         "guzzlehttp/guzzle": "^7.0"
     },
     "require-dev": {
         "laravel/pint": "^1.14",
         "nunomaduro/collision": "^8.8",
         "larastan/larastan": "^3.0",
-        "orchestra/testbench": "^10.0||^11.0",
+        "orchestra/testbench": "^11.0",
         "pestphp/pest": "^3.0||^4.0",
         "pestphp/pest-plugin-arch": "^3.0||^4.0",
         "pestphp/pest-plugin-laravel": "^3.0||^4.0",

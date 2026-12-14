@@ -25,7 +25,7 @@
         "illuminate/contracts": "^13.46",
         "illuminate/support": "^13.46",
         "illuminate/http": "^13.46",
-        "guzzlehttp/guzzle": "^7.0"
+        "guzzlehttp/guzzle": "^8.0"
     },
     "require-dev": {
         "laravel/pint": "^1.14",

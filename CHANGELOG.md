@@ -8,7 +8,7 @@ All notable changes to `bookstack-sync` will be documented in this file.
 
 ### Changed
 
-- **Laravel 12 is no longer supported: the package now requires `illuminate/*` `^13.46` and `orchestra/testbench` `^11.0`, and the Laravel 12 jobs are removed from the test matrix.** Reason: advisory PKSA-t3j2-z489-s8s7 (GHSA-4829-mfp9-g3rr, operator injection in `whereRelation()`, `wherePivot()` and `whereNot()`) affects every `laravel/framework` release below 13.46.0 and has no fix on the 12.x line, so Composer 2.11 no longer resolves any Laravel 12 release. Applications still on Laravel 12 keep resolving the last release with Laravel 12 support (2.0.0), which stays published unchanged. (AID-2550)
+- **Laravel 12 is no longer supported: the package now requires `illuminate/*` `^13.46` and `orchestra/testbench` `^11.0`, and the Laravel 12 jobs are removed from the test matrix.** Reason: advisory PKSA-t3j2-z489-s8s7 (GHSA-4829-mfp9-g3rr, operator injection in `whereRelation()`, `wherePivot()` and `whereNot()`) affects `laravel/framework` `>=13.0.0,<13.46.0` and `<12.77.0`. Applications still on Laravel 12 keep resolving the last release with Laravel 12 support (2.0.0), which stays published unchanged. (AID-2550) *Correction (2026-12-13): this entry first said that the advisory had no fix on the 12.x line and that Composer 2.11 no longer resolved any Laravel 12 release. That was wrong: Laravel 12.77.0 (2026-12-10) carries the fix on the 12.x line. Only the stated reason is corrected; the published range (`^13.46`) does not change.*
 
 ## [1.0.0] - 2025-12-25
 
